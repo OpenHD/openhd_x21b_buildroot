@@ -28,7 +28,7 @@ OPENHD_SITE_METHOD = git
 OPENHD_GIT_SUBMODULES = YES
 
 # Immutable application source; the manifest pins this Buildroot revision.
-OPENHD_VERSION = eba46fe47961875aa9aba8f25b685c256c3643b3
+OPENHD_VERSION = 7570d9a981b90321bfe38c183694d120f413fed8
 
 # Enable Git submodules if the project requires them
 OPENHD_GIT_SUBMODULES = YES
